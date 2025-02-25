@@ -8,7 +8,7 @@ Welcome to the VirtualJoystick wiki!
 
 ![image](https://github.com/user-attachments/assets/446c312c-965a-49dc-b4a6-3fbda57d9093)
 
-Clear Default Touch Interface and Open Mouse for Touch.
+Clear "Default Touch Interface" and Open "Use Mouse for Touch".
 
 # How to  run example project .
 
