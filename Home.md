@@ -4,7 +4,7 @@ Welcome to the VirtualJoystick wiki!
 
 1. download example project and add plugin to project: https://github.com/vimhe/VirtualJoystick/
 
-2. Set your project setting 
+2. Modify your project setting 
 
 ![image](https://github.com/user-attachments/assets/446c312c-965a-49dc-b4a6-3fbda57d9093)
 
